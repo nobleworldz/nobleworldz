@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Idowu Festus Clement
 
-<!--
-**nobleworldz/nobleworldz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Geospatial Analyst & GeoAI Product and Brand Designer**
 
-Here are some ideas to get you started:
+I explore how Earth observation, spatial analysis and artificial intelligence can support clearer decisions. I also design digital experiences and visual identities that make complex ideas easier to understand.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of focus
+
+- GIS and spatial analysis, cartography and field mapping
+- Remote sensing, Earth observation and environmental assessment
+- GeoAI and AI-assisted mapping
+- GeoAI product experiences and brand identity design
+
+## Tools
+
+ArcGIS Pro, QGIS, Google Earth Engine, ArcGIS StoryMaps, Power BI, Figma, Adobe Illustrator and Photoshop. I am also building my skills in Python and R.
+
+## Portfolio
+
+My portfolio brings together geospatial projects, training and professional experience. The source repository is currently private.
+
+---
+
+*Crafting Solution. Shaping Futures.*
